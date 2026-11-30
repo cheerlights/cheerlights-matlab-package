@@ -15,7 +15,7 @@ summary = "Read the live CheerLights color and its history in MATLAB."
 [[package]]
 name = "cheerlights"
 display-name = "CheerLights"
-version = "1.0.0"
+version = "1.0.1"
 id = "71206c92-f13f-495c-bbf4-edba38895790"
 package-root = "toolbox"
 summary = "Read the live CheerLights color and its history in MATLAB."
