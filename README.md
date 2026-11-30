@@ -2,7 +2,7 @@
 
 A MATLAB package that reads the live CheerLights color, its history, and the CheerLights palette.
 
-[![Release](https://img.shields.io/github/v/release/cheerlights/cheerlights-matlab-package)](https://github.com/cheerlights/cheerlights-matlab-package/releases) [![MATLAB](https://img.shields.io/badge/MATLAB-R2025b%2B-blue)](https://www.mathworks.com/products/matlab.html) [![CI](https://github.com/cheerlights/cheerlights-matlab-package/actions/workflows/ci.yml/badge.svg)](https://github.com/cheerlights/cheerlights-matlab-package/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-yellow)](LICENSE)
+[![View on File Exchange](https://www.mathworks.com/matlabcentral/images/matlab-file-exchange.svg)](https://www.mathworks.com/matlabcentral/fileexchange/185109-cheerlights) [![MATLAB](https://img.shields.io/badge/MATLAB-R2025b%2B-blue)](https://www.mathworks.com/products/matlab.html) [![CI](https://github.com/cheerlights/cheerlights-matlab-package/actions/workflows/ci.yml/badge.svg)](https://github.com/cheerlights/cheerlights-matlab-package/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-yellow)](LICENSE)
 
 [CheerLights](https://cheerlights.com) is a global network of lights that all show the same color, set by anyone on the [CheerLights Discord](https://cheerlights.com/discord).
 This package reads the public CheerLights feed (ThingSpeak channel 1417), so a MATLAB figure, a plot, or hardware you drive from MATLAB can follow the color.
@@ -10,7 +10,7 @@ It needs no API key and no toolboxes beyond MATLAB.
 
 ## Quick start
 
-Download `cheerlights.mltbx` from the [latest release](https://github.com/cheerlights/cheerlights-matlab-package/releases/latest), then install it in MATLAB R2026b or later:
+Download `cheerlights.mltbx` from [File Exchange](https://www.mathworks.com/matlabcentral/fileexchange/185109-cheerlights) or the [latest release](https://github.com/cheerlights/cheerlights-matlab-package/releases/latest), then install it in MATLAB R2026b or later:
 
 ```matlab
 mpminstall("cheerlights.mltbx", Prompt=false)
